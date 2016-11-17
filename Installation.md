@@ -1,4 +1,4 @@
-### Visual Studio
+### Visual Studio Extensions
 Open Visual Studio, go to _Tools &rarr; Extensions and Updates... &rarr; Online_ and search for "XPath Information" or simply "xpath".
 
 ### Visual Studio Marketplace
