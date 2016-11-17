@@ -1,3 +1,5 @@
+You can copy the XPath of the element or attribute at the caret position via the context menu. The XPath can be generated in various ways, as described in the following.
+
 ## Copy generic XPath
 
 __E.g. `/packages/package/`. Returns one ore more results.__ 
