@@ -6,6 +6,8 @@ Show and copy any XPath incl. XML namespaces; avoid XML namespace induced headac
 
 Keep track of the current XPath via the statusbar.
 
+![XPath Information screenshot.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/PackagePreviewImage.png)
+
 ## Features
 
 * Displays the XPath of the element or attribute at the caret position in the statusbar.
