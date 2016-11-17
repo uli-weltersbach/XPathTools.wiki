@@ -27,7 +27,7 @@ Copy an XPath which matches the current element or attribute by index, including
 
 ![Copying the absolute XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-absolute-XPath.png)
 
-## Distinct XPath
+### Distinct XPath
 
 __E.g. `/packages/package[@id='VSSDK.CoreUtility']`. Returns exactly one result if configured appropriately.__ 
 
@@ -43,7 +43,16 @@ You can configure which attributes and/or elements to use when generating distin
 
 ### Simple XPath
 
-* Copy the XPath of elements and attributes in various formats (incl. XMLNS, excl. XMLNS, absolute path etc.).
+__E.g. `/packages/package/element-in-custom-namespace`. Returns zero ore more results.__ 
+
+Copy an XPath which matches the current element or attribute and all similar elements or attributes in the document, __excluding__ any XML namespace information.
+
+This feature is mainly intended as a way of sending an XPath to another human without the need to explain the exact XPath.
+
+I have never used this feature, but some people apparently do :)
+
+![Copying the distinct XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-simple-XPath.png)
+
 * Run XPath queries via tool window.
 * Click search results to navigate.
 * Configure various options to match your XPath needs (e.g. XMLNS abbreviations to use when copying XPaths).
