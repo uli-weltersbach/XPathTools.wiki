@@ -1,6 +1,8 @@
-* Show, copy and run any XPath.
-* Navigate XPath search results at the click of a button.
-* Takes the pain out of XML namespaces.
+Show, copy and run any XPath.
+
+Navigate XPath search results at the click of a button.
+
+Takes the pain out of XML namespaces.
 
 ## Features
 
