@@ -1,4 +1,5 @@
-# XPath Information Visual Studio Plugin
+# XPath Information - Visual Studio Plugin
+
 Show, copy and run any XPath.
 
 Navigate XPath search results at the click of a button.
