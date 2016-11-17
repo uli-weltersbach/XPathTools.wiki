@@ -8,6 +8,10 @@ Copy an XPath which matches the current element or attribute and all similar ele
 
 ![Copying the generic XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-generic-XPath.png)
 
+You can configure certain attributes and elements to always be included in this XPath via "Always displayed attributes" available through the options page.
+
+![Configure always displayed attributes for generic XPaths.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Generic-XPath-options.png)
+
 ## Copy absolute XPath
 
 __E.g. `/packages[1]/package[5]`. Returns exactly one result.__
