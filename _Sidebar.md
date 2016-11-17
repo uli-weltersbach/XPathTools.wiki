@@ -1,0 +1,6 @@
+* [Home](https://github.com/uli-weltersbach/XPathInformation/wiki)
+* [Installation](https://github.com/uli-weltersbach/XPathInformation/wiki/Installation)
+* [Keeping track of XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Keeping-track-of-XPaths)
+* [Copying XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths)
+* [Running XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Running-XPaths)
+* [Sitecore Web.config include files](https://github.com/uli-weltersbach/XPathInformation/wiki/Sitecore-Web.config-include-files)
