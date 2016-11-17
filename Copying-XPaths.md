@@ -39,7 +39,3 @@ Copy an XPath which matches the current element or attribute, __excluding any XM
 This feature can be used to communicate an XPath to another human when the XMLNS information is irrelevant.
 
 ![Copying the XPath excl. XMLNS to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-simple-XPath.png)
-
-* Run XPath queries via tool window.
-* Click search results to navigate.
-* Configure various options to match your XPath needs (e.g. XMLNS abbreviations to use when copying XPaths).
