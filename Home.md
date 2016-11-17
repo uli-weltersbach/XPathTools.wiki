@@ -1,10 +1,8 @@
 # XPath Information - Visual Studio Plugin
 
-Show, copy and run any XPath.
-
-Navigate XPath search results at the click of a button.
-
-Takes the pain out of XML namespaces.
+* Run any XPath and XPath function; navigate through results at the click of a button.
+* Show and copy any XPath incl. XML namespaces; avoid XML namespace induced headaches.
+* Keep track of the current XPath via the statusbar.
 
 ## Features
 
