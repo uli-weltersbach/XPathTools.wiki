@@ -8,10 +8,7 @@ When working in documents containing XML markup, the XPath of the element or att
 
 ![Displays the XPath of the element or attribute at the caret position in the statusbar.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Statusbar.png)
 
-### Copying an XPath to the clipboard
-When an element or attribute is selected in the Visual Studio editor, the corresponding XPath can be copied to the clipboard in various formats, described in the following.
-
-### Generic XPath
+### Copy generic XPath
 
 __E.g. `/packages/package/`. Returns one ore more results.__ 
 
@@ -19,7 +16,7 @@ Copy an XPath which matches the current element or attribute and all similar ele
 
 ![Copying the generic XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-generic-XPath.png)
 
-### Absolute XPath
+### Copy absolute XPath
 
 __E.g. `/packages[1]/package[5]`. Returns exactly one result.__
 
@@ -27,7 +24,7 @@ Copy an XPath which matches the current element or attribute by index, including
 
 ![Copying the absolute XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-absolute-XPath.png)
 
-### Distinct XPath
+### Copy distinct XPath
 
 __E.g. `/packages/package[@id='VSSDK.CoreUtility']`. Returns exactly one result if configured appropriately.__ 
 
@@ -41,17 +38,15 @@ You can configure which attributes and/or elements to use when generating distin
 
 ![Configuring which traits to use when generating a distinct XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Distinct-XPath-options.png)
 
-### Simple XPath
+### Copy XPath excl. XMLNS
 
-__E.g. `/packages/package/element-in-custom-namespace`. Returns zero ore more results.__ 
+__E.g. `/packages/package/element-in-custom-namespace`. Returns zero(!) or more results.__ 
 
-Copy an XPath which matches the current element or attribute and all similar elements or attributes in the document, __excluding__ any XML namespace information.
+Copy an XPath which matches the current element or attribute, __excluding any XML namespaces__.
 
-This feature is mainly intended as a way of sending an XPath to another human without the need to explain the exact XPath.
+This feature can be used to communicate an XPath to another human when the XMLNS information is irrelevant.
 
-I have never used this feature, but some people apparently do :)
-
-![Copying the distinct XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-simple-XPath.png)
+![Copying the XPath excl. XMLNS to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-simple-XPath.png)
 
 * Run XPath queries via tool window.
 * Click search results to navigate.
