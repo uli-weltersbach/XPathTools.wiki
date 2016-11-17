@@ -13,3 +13,5 @@ Takes the pain out of XML namespaces.
 * Run XPath queries via tool window.
 * Click search results to navigate.
 * Configure various options to match your XPath needs (e.g. XMLNS abbreviations to use when copying XPaths).
+
+If you find this plugin helpful, pay me in shiny stars by rating it on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=UliWeltersbach.XPathInformation) :)
