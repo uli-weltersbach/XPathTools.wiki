@@ -5,10 +5,10 @@
 ### [Keeping track of XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Keeping-track-of-XPaths)
 
 ### [Copying XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths)
-* [Generic](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-generic-xpath)
-* [Absolute](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-absolute-xpath)
-* [Distinct](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-distinct-xpath)
-* [Excl. XMLNS](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-xpath-excl-xmlns)
+* [... incl. XMLNS](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-generic-xpath)
+* [... by index](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-absolute-xpath)
+* [... by values](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-distinct-xpath)
+* [... excl. XMLNS](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-xpath-excl-xmlns)
 
 ### [Running XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Running-XPaths)
 * [Simple queries](https://github.com/uli-weltersbach/XPathInformation/wiki/Running-XPaths#simple-queries)
