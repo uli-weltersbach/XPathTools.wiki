@@ -24,7 +24,7 @@ Copy an XPath which matches the current element or attribute by index, including
 
 __E.g. `/packages/package[@id='VSSDK.CoreUtility']`. Returns exactly one result if configured appropriately.__ 
 
-In some cases you'd like to consistenly get only one result, but can't use an absolute XPath because the content which the XPath targets changes: e.g. an App.config or Web.config file which changes over time as settings are added and removed somewhere in the XML node tree.
+In some cases you'd like to consistenly get only one result, but can't use an index-based XPath because the content which the XPath targets changes: e.g. an App.config or Web.config file which changes over time as settings are added and removed somewhere in the XML node tree.
 
 For these situations you can use an XPath which relies on some distinct feature of the element you're targeting. I usually end up using attributes like "name", "id" or "type" which often contain unique values.
 
