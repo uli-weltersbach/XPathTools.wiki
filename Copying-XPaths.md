@@ -20,7 +20,7 @@ Copy an XPath which matches the current element or attribute by index, including
 
 ![Copying the absolute XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-absolute-XPath.png)
 
-## Copy attribute-based XPath
+## Copy value-based XPath
 
 __E.g. `/packages/package[@id='VSSDK.CoreUtility']`. Returns exactly one result if configured appropriately.__ 
 
