@@ -6,7 +6,7 @@
 
 ### [Copying XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths)
 * [... incl. XMLNS](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-generic-xpath)
-* [... by index](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-absolute-xpath)
+* [... by index](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-index-based-xpath)
 * [... by values](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-distinct-xpath)
 * [... excl. XMLNS](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-xpath-excl-xmlns)
 
