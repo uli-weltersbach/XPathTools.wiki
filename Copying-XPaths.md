@@ -12,7 +12,7 @@ You can configure certain attributes and elements to always be included in this 
 
 ![Configure always displayed attributes for generic XPaths.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Generic-XPath-options.png)
 
-## Copy absolute XPath
+## Copy index-based XPath
 
 __E.g. `/packages[1]/package[5]`. Returns exactly one result.__
 
@@ -20,7 +20,7 @@ Copy an XPath which matches the current element or attribute by index, including
 
 ![Copying the absolute XPath to an element or attribute.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Copy-absolute-XPath.png)
 
-## Copy distinct XPath
+## Copy attribute-based XPath
 
 __E.g. `/packages/package[@id='VSSDK.CoreUtility']`. Returns exactly one result if configured appropriately.__ 
 
