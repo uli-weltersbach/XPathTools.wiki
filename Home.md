@@ -9,3 +9,5 @@
 ![XPath Information screenshot.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/PackagePreviewImage.png)
 
 If you find this plugin helpful, please rate it on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=UliWeltersbach.XPathInformation) :)
+
+[![Build status](https://ci.appveyor.com/api/projects/status/q8j6j61ho4oa23ww?svg=true)](https://ci.appveyor.com/project/uli-weltersbach/xpathinformation)
