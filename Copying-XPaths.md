@@ -2,7 +2,7 @@ You can copy the XPath of the element or attribute at the caret position via the
 
 ## Copy generic XPath
 
-__E.g. `/packages/package/`. Returns one ore more results.__ 
+__E.g. `/packages/package`. Returns one ore more results.__ 
 
 Copy an XPath which matches the current element or attribute and all similar elements or attributes in the document, including the correct XML namespaces.
 
