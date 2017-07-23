@@ -2,4 +2,6 @@ When working in documents containing XML markup, the XPath of the element or att
 
 ![Displays the XPath of the element or attribute at the caret position in the statusbar.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Statusbar.png)
 
-The XPath in the statusbar is generated using the generic XPath strategy, as described in [Copy generic XPath](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-generic-xpath).
+The XPath format can be changed using the options page.
+
+![Statusbar XPath format setting](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/Statusbar-XPath-format-setting.png)
