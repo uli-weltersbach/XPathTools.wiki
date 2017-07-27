@@ -6,11 +6,11 @@ __E.g. `/packages/package`. Returns one or more results.__
 
 Copy an XPath which matches the current element or attribute and all similar elements or attributes in the document, including the correct XML namespaces.
 
-![Copying the generic XPath to an element or attribute.](/images/Copy-generic-XPath.png)
+![Copying the generic XPath to an element or attribute.](images/Copy-generic-XPath.png)
 
 You can configure certain attributes and elements to always be included in this XPath via "Always displayed attributes" available through the options page.
 
-![Configure always displayed attributes for generic XPaths.](/images/Generic-XPath-options.png)
+![Configure always displayed attributes for generic XPaths.](images/Generic-XPath-options.png)
 
 ## Copy index-based XPath
 
@@ -18,7 +18,7 @@ __E.g. `/packages[1]/package[5]`. Returns exactly one result.__
 
 Copy an XPath which matches the current element or attribute by index, including the correct XML namespaces. 
 
-![Copying the absolute XPath to an element or attribute.](/images/Copy-absolute-XPath.png)
+![Copying the absolute XPath to an element or attribute.](images/Copy-absolute-XPath.png)
 
 ## Copy value-based XPath
 
@@ -30,9 +30,9 @@ For these situations you can use an XPath which relies on some distinct feature 
 
 You can configure which attributes and/or elements to use when generating distinct XPaths via the options page of the extension.
 
-![Copying the distinct XPath to an element or attribute.](/images/Copy-distinct-XPath.png)
+![Copying the distinct XPath to an element or attribute.](images/Copy-distinct-XPath.png)
 
-![Configuring which traits to use when generating a distinct XPath to an element or attribute.](/images/Distinct-XPath-options.png)
+![Configuring which traits to use when generating a distinct XPath to an element or attribute.](images/Distinct-XPath-options.png)
 
 ## Copy XPath excl. XMLNS
 
@@ -42,4 +42,4 @@ Copy an XPath which matches the current element or attribute, __excluding any XM
 
 This feature can be used to communicate an XPath to another human when the XMLNS information is irrelevant.
 
-![Copying the XPath excl. XMLNS to an element or attribute.](/images/Copy-simple-XPath.png)
+![Copying the XPath excl. XMLNS to an element or attribute.](images/Copy-simple-XPath.png)
