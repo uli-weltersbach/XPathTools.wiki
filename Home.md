@@ -1,4 +1,4 @@
-# XPath Information - Visual Studio Plugin
+# XPath Tools - Visual Studio Plugin
 
 * Run any XPath and XPath function; navigate through results at the click of a button.
 
@@ -6,8 +6,8 @@
 
 * Keep track of the current XPath via the statusbar.
 
-![XPath Information screenshot.](images/PackagePreviewImage.png)
+![XPath Tools screenshot.](images/PackagePreviewImage.png)
 
-If you find this plugin helpful, please rate it on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=UliWeltersbach.XPathInformation) :)
+If you find this plugin helpful, please rate it on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=UliWeltersbach.XPathTools) :)
 
-[![Build status](https://ci.appveyor.com/api/projects/status/q8j6j61ho4oa23ww/branch/master?svg=true)](https://ci.appveyor.com/project/uli-weltersbach/xpathinformation/branch/master)
+[![Build status](https://ci.appveyor.com/api/projects/status/q8j6j61ho4oa23ww/branch/master?svg=true)](https://ci.appveyor.com/project/uli-weltersbach/xpathtools/branch/master)
