@@ -6,7 +6,7 @@
 
 * Keep track of the current XPath via the statusbar.
 
-![XPath Information screenshot.](https://github.com/uli-weltersbach/XPathInformation/blob/master/ReasonCodeExample.XPathInformation/Assets/Screenshots/PackagePreviewImage.png)
+![XPath Information screenshot.](/images/PackagePreviewImage.png)
 
 If you find this plugin helpful, please rate it on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=UliWeltersbach.XPathInformation) :)
 

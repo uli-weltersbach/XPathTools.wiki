@@ -1,17 +1,17 @@
-### [Home](https://github.com/uli-weltersbach/XPathInformation/wiki)
+### [Home](/wiki)
 
-### [Installation](https://github.com/uli-weltersbach/XPathInformation/wiki/Installation)
+### [Installation](/wiki/Installation)
 
-### [Keeping track of XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Keeping-track-of-XPaths)
+### [Keeping track of XPaths](/wiki/Keeping-track-of-XPaths)
 
-### [Copying XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths)
-* [... incl. XMLNS](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-generic-xpath)
-* [... by index](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-index-based-xpath)
-* [... by values](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-value-based-xpath)
-* [... excl. XMLNS](https://github.com/uli-weltersbach/XPathInformation/wiki/Copying-XPaths#copy-xpath-excl-xmlns)
+### [Copying XPaths](/wiki/Copying-XPaths)
+* [... incl. XMLNS](/wiki/Copying-XPaths#copy-generic-xpath)
+* [... by index](/wiki/Copying-XPaths#copy-index-based-xpath)
+* [... by values](/wiki/Copying-XPaths#copy-value-based-xpath)
+* [... excl. XMLNS](/wiki/Copying-XPaths#copy-xpath-excl-xmlns)
 
-### [Running XPaths](https://github.com/uli-weltersbach/XPathInformation/wiki/Running-XPaths)
-* [Simple queries](https://github.com/uli-weltersbach/XPathInformation/wiki/Running-XPaths#simple-queries)
-* [Function evaluation](https://github.com/uli-weltersbach/XPathInformation/wiki/Running-XPaths#function-evaluation)
+### [Running XPaths](/wiki/Running-XPaths)
+* [Simple queries](/wiki/Running-XPaths#simple-queries)
+* [Function evaluation](/wiki/Running-XPaths#function-evaluation)
 
-### [Sitecore Web.config include files](https://github.com/uli-weltersbach/XPathInformation/wiki/Sitecore-Web.config-include-files)
+### [Sitecore Web.config include files](/wiki/Sitecore-Web.config-include-files)
